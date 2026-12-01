@@ -1,7 +1,7 @@
 locals {
   name        = "ct"
   environment = "networking"
-  region      = "us-east-1"
+  region      = "ca-central-1"
   role_arn    = "arn:aws:iam::${data.aws_caller_identity.current.id}:role/CT-networking-test-sw"
   cidr_block  = "10.10.0.0/16"
 }
